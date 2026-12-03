@@ -4,14 +4,18 @@
         "TMM": 20,
         "Meccanica dei fluidi": 22,
         "Elementi di Costruzione di Macchine": 26,
-        "Fondamenti di Meccanica Strutturale": 133
+        "Fondamenti di Meccanica Strutturale": 133,
+        "Analisi 2": 203
     },
     "files": {
         "Fisica 2/Fisica 2 Descrovi.pdf": 18,
         "Elementi di Costruzione di Macchine/Elementi di Costruzione di Macchine.pdf": 27,
         "TMM/Domande TMM.link.txt": 84,
         "Fondamenti di Meccanica Strutturale/FMS-esami.pdf": 135,
-        "Meccanica dei fluidi/Meccanica dei Fluidi.pdf": 190
+        "Meccanica dei fluidi/Meccanica dei Fluidi.pdf": 190,
+        "Analisi 2/Analisi 2 Esercitazioni.pdf": 205,
+        "Analisi 2/Analisi 2 Teoria.pdf": 206,
+        "Analisi 2/Analisi 2 Completo.pdf": 207
     },
     "index_msg_id": 10,
     "hashes": {
@@ -19,7 +23,10 @@
         "Elementi di Costruzione di Macchine/Elementi di Costruzione di Macchine.pdf": "b726bb44f54365381ce60c4540f4becb",
         "TMM/Domande TMM.link.txt": "13da7a0cf8d168f96bda1d79daf023e7",
         "Fondamenti di Meccanica Strutturale/FMS-esami.pdf": "9a24b0518ffb8f5898efd93a04e55aeb",
-        "Meccanica dei fluidi/Meccanica dei Fluidi.pdf": "15088acfa68cd77bd6d9b1b7f0fa76f6"
+        "Meccanica dei fluidi/Meccanica dei Fluidi.pdf": "15088acfa68cd77bd6d9b1b7f0fa76f6",
+        "Analisi 2/Analisi 2 Esercitazioni.pdf": "2adcb84ab5e294611e9da41f2183ce32",
+        "Analisi 2/Analisi 2 Teoria.pdf": "8e70294c97120644c06c0d7b8da32076",
+        "Analisi 2/Analisi 2 Completo.pdf": "cb1e55feac455211b430dd924d47019b"
     },
     "issues_topic_id": 42
 }
