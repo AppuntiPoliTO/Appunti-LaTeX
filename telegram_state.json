@@ -6,7 +6,8 @@
         "Elementi di Costruzione di Macchine": 26,
         "Fondamenti di Meccanica Strutturale": 133,
         "Analisi 2": 203,
-        "Analisi 1": 222
+        "Analisi 1": 222,
+        "Elettrotecnica e Macchine Elettriche": 226
     },
     "files": {
         "Fisica 2/Fisica 2 Descrovi.pdf": 18,
@@ -18,7 +19,8 @@
         "Analisi 2/Analisi 2 Teoria.pdf": 206,
         "Analisi 2/Analisi 2 Completo.pdf": 207,
         "Analisi 1/Analisi 1.pdf": 224,
-        "Fondamenti di Meccanica Strutturale/FMS-Appunti.pdf": 225
+        "Fondamenti di Meccanica Strutturale/FMS-Appunti.pdf": 225,
+        "Elettrotecnica e Macchine Elettriche/Elettrotecnica.pdf": 228
     },
     "index_msg_id": 10,
     "hashes": {
@@ -31,7 +33,8 @@
         "Analisi 2/Analisi 2 Teoria.pdf": "8e70294c97120644c06c0d7b8da32076",
         "Analisi 2/Analisi 2 Completo.pdf": "cb1e55feac455211b430dd924d47019b",
         "Analisi 1/Analisi 1.pdf": "6462f9bae54220cffd47888f1dd5556a",
-        "Fondamenti di Meccanica Strutturale/FMS-Appunti.pdf": "3b8471d6a6f190811482157bd4fc4b8f"
+        "Fondamenti di Meccanica Strutturale/FMS-Appunti.pdf": "3b8471d6a6f190811482157bd4fc4b8f",
+        "Elettrotecnica e Macchine Elettriche/Elettrotecnica.pdf": "7af6f25a79bc4f4931f672d865321eec"
     },
     "issues_topic_id": 42
 }
