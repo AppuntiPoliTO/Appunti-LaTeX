@@ -5,7 +5,8 @@
         "Meccanica dei fluidi": 22,
         "Elementi di Costruzione di Macchine": 26,
         "Fondamenti di Meccanica Strutturale": 133,
-        "Analisi 2": 203
+        "Analisi 2": 203,
+        "Analisi 1": 222
     },
     "files": {
         "Fisica 2/Fisica 2 Descrovi.pdf": 18,
@@ -15,7 +16,8 @@
         "Meccanica dei fluidi/Meccanica dei Fluidi.pdf": 190,
         "Analisi 2/Analisi 2 Esercitazioni.pdf": 205,
         "Analisi 2/Analisi 2 Teoria.pdf": 206,
-        "Analisi 2/Analisi 2 Completo.pdf": 207
+        "Analisi 2/Analisi 2 Completo.pdf": 207,
+        "Analisi 1/Analisi 1.pdf": 224
     },
     "index_msg_id": 10,
     "hashes": {
@@ -26,7 +28,8 @@
         "Meccanica dei fluidi/Meccanica dei Fluidi.pdf": "4dd874433bc7f3510853ca05b1aa8527",
         "Analisi 2/Analisi 2 Esercitazioni.pdf": "2adcb84ab5e294611e9da41f2183ce32",
         "Analisi 2/Analisi 2 Teoria.pdf": "8e70294c97120644c06c0d7b8da32076",
-        "Analisi 2/Analisi 2 Completo.pdf": "cb1e55feac455211b430dd924d47019b"
+        "Analisi 2/Analisi 2 Completo.pdf": "cb1e55feac455211b430dd924d47019b",
+        "Analisi 1/Analisi 1.pdf": "6462f9bae54220cffd47888f1dd5556a"
     },
     "issues_topic_id": 42
 }
